@@ -18,7 +18,7 @@ and `eindopdracht2` (a jQuery memory game, `GameField`/`Button`).
 
 ## Stack after modernization
 
-- PHP 8.2 (installed at `D:\PHP\8.2.11`) — all files lint-clean; the
+- PHP 8.2 — all files lint-clean; the
   classes declare their properties properly (no PHP 8.2 dynamic-property
   deprecations)
 - jQuery upgraded to **3.7.1** in `eindopdracht2` (was 3.3.1)
